@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Time_Zone_Converter</string>
+    <string name="pick_date_time"><![CDATA[Pick Date & Time]]></string>
+</resources>
